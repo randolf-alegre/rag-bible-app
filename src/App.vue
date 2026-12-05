@@ -1,5 +1,10 @@
+<script setup>
+import { Analytics } from '@vercel/analytics/vue'
+</script>
+
 <template>
   <v-app class="sanctuary">
+    <Analytics />
     <v-app-bar class="sanctuary-bar" color="transparent" flat>
       <div class="sanctuary-bar-inner">
         <router-link to="/" class="sanctuary-brand">RAG Bible</router-link>
